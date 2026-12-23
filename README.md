@@ -208,14 +208,14 @@ https://www.figma.com/design/tmImpRkZhH9AcDFUYg3LSe/Untitled?node-id=21-5&t=cued
 
 | № | Вариант | Текст | Фон | Контраст |
 |---|---|---|---|---|
-| 1 | `Primary` · `Default` | `Neutral/0` | `Primary/500` | |
-| 2 | `Primary` · `Hover` | `Neutral/0` | `Primary/700` | |
-| 3 | `Primary` · `Pressed` | `Neutral/0` | `Primary/900` | |
-| 4 | `Secondary` · `Default` | `Primary/500` | `Neutral/0` | |
-| 5 | `Secondary` · `Hover` | `Primary/700` | `Primary/100` | |
-| 6 | `Secondary` · `Pressed` | `Primary/900` | `Primary/100` | |
-| 7 | `Text` · `Hover` | `Primary/700` | `Neutral/50` | |
-| 8 | `Text` · `Pressed` | `Primary/700` | `Neutral/100` | |
+| 1 | `Primary` · `Default` | `Neutral/0` | `Primary/500` | 7.65 |
+| 2 | `Primary` · `Hover` | `Neutral/0` | `Primary/700` | 11.54 |
+| 3 | `Primary` · `Pressed` | `Neutral/0` | `Primary/900` | 16.45 |
+| 4 | `Secondary` · `Default` | `Primary/500` | `Neutral/0` | 7.65 |
+| 5 | `Secondary` · `Hover` | `Primary/700` | `Primary/100` | 9.82 |
+| 6 | `Secondary` · `Pressed` | `Primary/900` | `Primary/100` | 14.00 |
+| 7 | `Text` · `Hover` | `Primary/700` | `Neutral/50` | 10.77 |
+| 8 | `Text` · `Pressed` | `Primary/700` | `Neutral/100` | 9.50 |
 
 ## Как сдать работу через GitHub
 
